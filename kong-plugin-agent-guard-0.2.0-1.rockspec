@@ -2,7 +2,7 @@ package = "kong-plugin-agent-guard"
 version = "0.2.0-1"
 
 source = {
-  url = "git+https://github.com/complyee/kong-plugin-agent-guard",
+  url = "git+https://github.com/courtzide-ai/kong-plugin-agent-guard",
   tag = "v0.2.0",
 }
 
