@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 — 2026-12-26
+
+- Maintenance release: update the LuaRocks manifest to `0.2.1-1` with source tag `v0.2.1`, retaining the `courtzide-ai` repository.
+- Report plugin version `0.2.1`; no runtime or enforcement behaviour changes from `0.2.0`.
+
 ## 0.2.0 — 2026-11-12
 
 - Fix: offline `verify` loads the Ed25519 key as SubjectPublicKeyInfo DER (with params/JWK fallbacks) and logs load/verify failures; confirmed by the live Kong 3.9 suite (19/19).
